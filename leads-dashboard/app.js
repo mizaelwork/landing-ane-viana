@@ -174,6 +174,7 @@
     { event: 'click_telegram_vip',  label: 'Telegram VIP' },
     { event: 'click_grupo_gratis',  label: 'Grupo Grátis' },
     { event: 'click_closefans',     label: 'Closefans'    },
+    { event: 'click_fatalfans',     label: 'Fatal Fans'   },
     { event: 'click_privacy',       label: 'Privacy'      },
     { event: 'click_instagram',     label: 'Instagram'    }
   ];

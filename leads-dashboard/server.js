@@ -57,6 +57,7 @@ const EVENT_MAP = {
   click_telegram_vip:  'Lead',
   click_grupo_gratis:  'ViewContent',
   click_closefans:     'ViewContent',
+  click_fatalfans:     'ViewContent',
   click_privacy:       'ViewContent',
   click_instagram:     'ViewContent'
 };
